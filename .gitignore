@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+build/
+**/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Keystores / signing
+*.jks
+*.keystore
+keystore.properties
+
+# Generated APKs / bundles
+*.apk
+*.aab
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Kotlin / logs
+*.log
+.kotlin/
